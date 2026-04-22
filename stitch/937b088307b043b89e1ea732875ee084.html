@@ -1,0 +1,31 @@
+# sayac-app-43703 — Ürün Gereksinimleri Dokümanı (PRD)
+
+## 1. Genel Bakış
+sayac-app-43703, kullanıcıların artırma, azaltma ve sıfırlama işlemleri yapabileceği basit bir sayaç uygulamasıdır. React + Vite + TypeScript + Tailwind CSS ile geliştirilmiş, tek sayfalı (SPA) bir web uygulamasıdır. Türkçe arayüze sahiptir ve masaüstü ile mobil tarayıcılarda sorunsuz çalışır.
+
+## 2. Hedefler
+1. Kullanıcı sayıyı 1 artırabilmeli.
+2. Kullanıcı sayıyı 1 azaltabilmeli.
+3. Kullanıcı sayıyı sıfırlayabilmeli.
+4. Sayı negatif değere düşebilmeli.
+5. Sayı 0 ile 999.999 arasında kalabilmeli (üst sınır).
+6. Erişilebilirlik (WCAG 2.1 AA).
+7. Responsive (320px - 1920px).
+8. localStorage ile kalıcı veri.
+
+## 4. Fonksiyonel Gereksinimler
+- **Arttır:** +1 artış, 999.999 sınırında pasifleşme ve uyarı mesajı.
+- **Azalt:** -1 azalış, negatifte görsel uyarı (renk değişimi).
+- **Sıfırla:** Değeri 0 yapar.
+- **Görüntüleme:** Büyük font, pulse animasyonu.
+
+## 6. UI/UX Gereksinimler (Design System)
+- **Aesthetic:** Minimal, temiz.
+- **Renkler:** Primary #2563EB, Secondary #64748B, Background #F8FAFC, Surface #FFFFFF, Success #10B981, Error #EF4444, Warning #F59E0B.
+- **Tipografi:** Inter.
+- **İkonlar:** Lucide React.
+
+## 10. Ekranlar
+1. **Ana Sayfa:** Sayaç değeri + kontrol butonları.
+2. **Maksimum Uyarı:** 999.999'a ulaşınca çıkan modal/bilgi.
+3. **Sıfır Durumu:** Sıfırlandığında gösterilen hafif başarı bildirimi.

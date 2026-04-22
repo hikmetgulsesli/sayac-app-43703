@@ -1,0 +1,1287 @@
+{
+  "generatedAt": "2026-04-22T20:18:22.756Z",
+  "screenCount": 4,
+  "screens": {
+    "03209fdbaa544f568b5c79e40e9bf4a1": {
+      "screenId": "03209fdbaa544f568b5c79e40e9bf4a1",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "block",
+          "classes": [
+            "bg-[#f7f9fb]",
+            "dark:bg-slate-950",
+            "sticky",
+            "top-0",
+            "w-full",
+            "z-40",
+            "flat",
+            "no-shadows"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex-1",
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "px-6",
+            "relative",
+            "z-10",
+            "pb-24",
+            "md:pb-0"
+          ],
+          "childCount": 6
+        },
+        {
+          "tag": "nav",
+          "layout": "absolute",
+          "classes": [
+            "md:hidden",
+            "bg-white/80",
+            "dark:bg-slate-900/80",
+            "backdrop-blur-xl",
+            "fixed",
+            "bottom-0",
+            "w-full",
+            "z-50",
+            "border-t-0",
+            "rounded-t-3xl"
+          ],
+          "childCount": 1
+        }
+      ],
+      "buttons": [
+        {
+          "label": "settings",
+          "classes": [
+            "text-slate-500",
+            "dark:text-slate-400",
+            "hover:bg-slate-200/50",
+            "dark:hover:bg-slate-800/50",
+            "transition-colors",
+            "p-2",
+            "rounded-full"
+          ],
+          "icon": "settings",
+          "action": "click-action",
+          "expectedRoute": "#"
+        },
+        {
+          "label": "history",
+          "classes": [
+            "text-slate-500",
+            "dark:text-slate-400",
+            "hover:bg-slate-200/50",
+            "dark:hover:bg-slate-800/50",
+            "transition-colors",
+            "p-2",
+            "rounded-full"
+          ],
+          "icon": "history",
+          "action": "click-action",
+          "expectedRoute": "#"
+        },
+        {
+          "label": "remove",
+          "classes": [
+            "w-20",
+            "h-20",
+            "rounded-full",
+            "bg-surface-container-lowest",
+            "text-primary",
+            "flex",
+            "items-center",
+            "justify-center",
+            "hover:scale-95",
+            "transition-transform",
+            "duration-200",
+            "shadow-sm",
+            "border",
+            "border-outline-variant/10",
+            "group"
+          ],
+          "icon": "remove",
+          "action": "click-action"
+        },
+        {
+          "label": "add",
+          "classes": [
+            "w-20",
+            "h-20",
+            "rounded-full",
+            "bg-surface-variant/50",
+            "text-outline",
+            "flex",
+            "items-center",
+            "justify-center",
+            "opacity-40",
+            "cursor-not-allowed"
+          ],
+          "icon": "add",
+          "action": "create"
+        },
+        {
+          "label": "Tamam",
+          "classes": [
+            "w-full",
+            "py-4",
+            "rounded-xl",
+            "bg-gradient-to-br",
+            "from-primary",
+            "to-primary-container",
+            "text-on-primary",
+            "font-bold",
+            "uppercase",
+            "tracking-[0.05em]",
+            "text-sm",
+            "hover:opacity-90",
+            "active:scale-[0.98]",
+            "transition-all",
+            "shadow-md"
+          ],
+          "icon": null,
+          "action": "click-action"
+        },
+        {
+          "label": "settings",
+          "classes": [],
+          "icon": "settings",
+          "action": "click-action",
+          "expectedRoute": "/settings",
+          "routeInferred": true
+        },
+        {
+          "label": "remove",
+          "classes": [],
+          "icon": "remove",
+          "action": "click-action"
+        },
+        {
+          "label": "add",
+          "classes": [],
+          "icon": "add",
+          "action": "click-action"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [
+        {
+          "label": "calculate\n                    Sayaç",
+          "href": "#",
+          "classes": [
+            "text-[#2563EB]",
+            "dark:text-blue-400",
+            "font-bold",
+            "hover:bg-slate-200/50",
+            "dark:hover:bg-slate-800/50",
+            "transition-colors",
+            "px-4",
+            "py-2",
+            "rounded-lg",
+            "flex",
+            "items-center",
+            "gap-2"
+          ],
+          "icon": "calculate"
+        },
+        {
+          "label": "history\n                    Geçmiş",
+          "href": "#",
+          "classes": [
+            "text-slate-500",
+            "dark:text-slate-400",
+            "hover:bg-slate-200/50",
+            "dark:hover:bg-slate-800/50",
+            "transition-colors",
+            "px-4",
+            "py-2",
+            "rounded-lg",
+            "flex",
+            "items-center",
+            "gap-2"
+          ],
+          "icon": "history"
+        },
+        {
+          "label": "settings\n                    Ayarlar",
+          "href": "#",
+          "classes": [
+            "text-slate-500",
+            "dark:text-slate-400",
+            "hover:bg-slate-200/50",
+            "dark:hover:bg-slate-800/50",
+            "transition-colors",
+            "px-4",
+            "py-2",
+            "rounded-lg",
+            "flex",
+            "items-center",
+            "gap-2"
+          ],
+          "icon": "settings"
+        },
+        {
+          "label": "calculate\n                Sayaç",
+          "href": "#",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "bg-blue-50",
+            "dark:bg-blue-900/30",
+            "text-[#2563EB]",
+            "dark:text-blue-300",
+            "rounded-2xl",
+            "px-6",
+            "py-2",
+            "scale-95",
+            "transition-transform",
+            "duration-150"
+          ],
+          "icon": "calculate"
+        },
+        {
+          "label": "history\n                Geçmiş",
+          "href": "#",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-slate-400",
+            "dark:text-slate-500",
+            "px-6",
+            "py-2",
+            "hover:text-blue-600",
+            "dark:hover:text-blue-300",
+            "transition-colors"
+          ],
+          "icon": "history"
+        },
+        {
+          "label": "settings\n                Ayarlar",
+          "href": "#",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-slate-400",
+            "dark:text-slate-500",
+            "px-6",
+            "py-2",
+            "hover:text-blue-600",
+            "dark:hover:text-blue-300",
+            "transition-colors"
+          ],
+          "icon": "settings"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "calculate",
+        "history",
+        "settings",
+        "remove",
+        "add",
+        "warning"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "tertiary-fixed": "#ffdbcd",
+        "outline-variant": "#c3c6d7",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-primary": "#ffffff",
+        "surface-container-lowest": "#ffffff",
+        "surface": "#f7f9fb",
+        "on-background": "#191c1e",
+        "outline": "#737686",
+        "on-secondary-fixed-variant": "#38485d",
+        "primary-fixed": "#dbe1ff",
+        "surface-container-highest": "#e0e3e5",
+        "inverse-surface": "#2d3133",
+        "surface-dim": "#d8dadc",
+        "tertiary-fixed-dim": "#ffb596",
+        "secondary-fixed-dim": "#b7c8e1",
+        "primary-fixed-dim": "#b4c5ff",
+        "tertiary": "#943700",
+        "surface-bright": "#f7f9fb",
+        "surface-tint": "#0053db",
+        "on-error": "#ffffff",
+        "primary-container": "#2563eb",
+        "on-tertiary-fixed": "#360f00",
+        "on-surface-variant": "#434655",
+        "on-secondary": "#ffffff",
+        "on-primary-container": "#eeefff",
+        "on-secondary-fixed": "#0b1c30",
+        "secondary-container": "#d0e1fb",
+        "inverse-primary": "#b4c5ff",
+        "surface-container-high": "#e6e8ea",
+        "surface-container": "#eceef0",
+        "tertiary-container": "#bc4800",
+        "background": "#f7f9fb",
+        "error-container": "#ffdad6",
+        "secondary": "#505f76",
+        "on-primary-fixed-variant": "#003ea8",
+        "surface-variant": "#e0e3e5",
+        "inverse-on-surface": "#eff1f3",
+        "on-error-container": "#93000a",
+        "primary": "#004ac6",
+        "on-surface": "#191c1e",
+        "on-tertiary": "#ffffff",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-container": "#54647a",
+        "surface-container-low": "#f2f4f6",
+        "secondary-fixed": "#d3e4fe",
+        "error": "#ba1a1a",
+        "on-tertiary-container": "#ffede6",
+        "success-container": "#d1fae5",
+        "on-success-container": "#065f46"
+      },
+      "fonts": [
+        "Inter",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "flexDirection": "col",
+        "gap": "8"
+      },
+      "tabBar": [
+        {
+          "label": "Sayaç",
+          "icon": "calculate",
+          "active": false
+        },
+        {
+          "label": "Geçmiş",
+          "icon": "history",
+          "active": false
+        },
+        {
+          "label": "Ayarlar",
+          "icon": "settings",
+          "active": false
+        },
+        {
+          "label": "Sayaç",
+          "icon": "calculate",
+          "active": true
+        },
+        {
+          "label": "Geçmiş",
+          "icon": "history",
+          "active": false
+        },
+        {
+          "label": "Ayarlar",
+          "icon": "settings",
+          "active": false
+        }
+      ],
+      "title": "Maksimum Uyarı"
+    },
+    "268ff38f4c16456d9abe8a4c470a2c30": {
+      "screenId": "268ff38f4c16456d9abe8a4c470a2c30",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "block",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "justify-between",
+            "items-center",
+            "px-6",
+            "py-4",
+            "w-full",
+            "max-w-screen-xl",
+            "mx-auto",
+            "bg-surface-bright/80"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "md:hidden",
+            "flex",
+            "justify-between",
+            "items-center",
+            "px-6",
+            "py-4",
+            "w-full",
+            "bg-surface-bright/80",
+            "backdrop-blur-xl",
+            "sticky"
+          ],
+          "childCount": 1
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex-grow",
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "px-6",
+            "pb-32",
+            "md:pb-12",
+            "w-full",
+            "max-w-screen-xl"
+          ],
+          "childCount": 9
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-row",
+          "classes": [
+            "md:hidden",
+            "fixed",
+            "bottom-0",
+            "left-0",
+            "w-full",
+            "flex",
+            "justify-around",
+            "items-center",
+            "px-4",
+            "pb-6"
+          ],
+          "childCount": 0
+        }
+      ],
+      "buttons": [
+        {
+          "label": "settings",
+          "classes": [
+            "p-2",
+            "text-secondary",
+            "hover:text-primary",
+            "hover:bg-surface-container",
+            "transition-colors",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center",
+            "group"
+          ],
+          "icon": "settings",
+          "action": "click-action",
+          "expectedRoute": "/settings",
+          "routeInferred": true
+        },
+        {
+          "label": "history",
+          "classes": [
+            "p-2",
+            "text-secondary",
+            "hover:text-primary",
+            "hover:bg-surface-container",
+            "transition-colors",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center",
+            "group"
+          ],
+          "icon": "history",
+          "action": "click-action",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "label": "history",
+          "classes": [
+            "p-2",
+            "text-secondary",
+            "hover:text-primary",
+            "transition-colors",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "history",
+          "action": "click-action",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "label": "settings",
+          "classes": [
+            "p-2",
+            "text-secondary",
+            "hover:text-primary",
+            "transition-colors",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "settings",
+          "action": "click-action",
+          "expectedRoute": "/settings",
+          "routeInferred": true
+        },
+        {
+          "label": "remove",
+          "classes": [
+            "w-16",
+            "h-16",
+            "rounded-full",
+            "bg-surface-container-low",
+            "text-outline",
+            "flex",
+            "items-center",
+            "justify-center",
+            "cursor-not-allowed",
+            "opacity-50",
+            "transition-all"
+          ],
+          "icon": "remove",
+          "action": "click-action"
+        },
+        {
+          "label": "add",
+          "classes": [
+            "w-20",
+            "h-20",
+            "rounded-full",
+            "bg-gradient-to-br",
+            "from-primary",
+            "to-primary-container",
+            "text-on-primary",
+            "shadow-[0_15px_30px_rgba(0,74,198,0.2)]",
+            "flex",
+            "items-center",
+            "justify-center",
+            "hover:shadow-[0_20px_40px_rgba(0,74,198,0.3)]",
+            "transition-all",
+            "duration-300",
+            "hover:scale-105",
+            "active:scale-95"
+          ],
+          "icon": "add",
+          "action": "create"
+        },
+        {
+          "label": "calculate\nSayaç",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "bg-primary-fixed/50",
+            "text-primary",
+            "rounded-2xl",
+            "px-6",
+            "py-2",
+            "transition-transform",
+            "duration-150",
+            "active:scale-95"
+          ],
+          "icon": "calculate",
+          "action": "click-action"
+        },
+        {
+          "label": "history\nGeçmiş",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-secondary",
+            "px-6",
+            "py-2",
+            "transition-colors",
+            "hover:text-primary",
+            "active:scale-95"
+          ],
+          "icon": "history",
+          "action": "click-action",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "label": "settings\nAyarlar",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-secondary",
+            "px-6",
+            "py-2",
+            "transition-colors",
+            "hover:text-primary",
+            "active:scale-95"
+          ],
+          "icon": "settings",
+          "action": "click-action",
+          "expectedRoute": "/settings",
+          "routeInferred": true
+        },
+        {
+          "label": "settings",
+          "classes": [],
+          "icon": "settings",
+          "action": "click-action",
+          "expectedRoute": "/settings",
+          "routeInferred": true
+        },
+        {
+          "label": "remove",
+          "classes": [],
+          "icon": "remove",
+          "action": "click-action"
+        },
+        {
+          "label": "add",
+          "classes": [],
+          "icon": "add",
+          "action": "click-action"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [
+        {
+          "label": "Sayaç",
+          "href": "#",
+          "classes": [
+            "text-primary",
+            "font-bold",
+            "font-label",
+            "uppercase",
+            "tracking-widest",
+            "text-sm",
+            "transition-colors",
+            "hover:text-primary-container"
+          ],
+          "icon": null
+        },
+        {
+          "label": "Geçmiş",
+          "href": "#",
+          "classes": [
+            "text-secondary",
+            "font-medium",
+            "font-label",
+            "uppercase",
+            "tracking-widest",
+            "text-sm",
+            "transition-colors",
+            "hover:text-primary"
+          ],
+          "icon": null
+        },
+        {
+          "label": "Ayarlar",
+          "href": "#",
+          "classes": [
+            "text-secondary",
+            "font-medium",
+            "font-label",
+            "uppercase",
+            "tracking-widest",
+            "text-sm",
+            "transition-colors",
+            "hover:text-primary"
+          ],
+          "icon": null
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "settings",
+        "history",
+        "check_circle",
+        "remove",
+        "add",
+        "calculate"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "tertiary-fixed": "#ffdbcd",
+        "outline-variant": "#c3c6d7",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-primary": "#ffffff",
+        "surface-container-lowest": "#ffffff",
+        "surface": "#f7f9fb",
+        "on-background": "#191c1e",
+        "outline": "#737686",
+        "on-secondary-fixed-variant": "#38485d",
+        "primary-fixed": "#dbe1ff",
+        "surface-container-highest": "#e0e3e5",
+        "inverse-surface": "#2d3133",
+        "surface-dim": "#d8dadc",
+        "tertiary-fixed-dim": "#ffb596",
+        "secondary-fixed-dim": "#b7c8e1",
+        "primary-fixed-dim": "#b4c5ff",
+        "tertiary": "#943700",
+        "surface-bright": "#f7f9fb",
+        "surface-tint": "#0053db",
+        "on-error": "#ffffff",
+        "primary-container": "#2563eb",
+        "on-tertiary-fixed": "#360f00",
+        "on-surface-variant": "#434655",
+        "on-secondary": "#ffffff",
+        "on-primary-container": "#eeefff",
+        "on-secondary-fixed": "#0b1c30",
+        "secondary-container": "#d0e1fb",
+        "inverse-primary": "#b4c5ff",
+        "surface-container-high": "#e6e8ea",
+        "surface-container": "#eceef0",
+        "tertiary-container": "#bc4800",
+        "background": "#f7f9fb",
+        "error-container": "#ffdad6",
+        "secondary": "#505f76",
+        "on-primary-fixed-variant": "#003ea8",
+        "surface-variant": "#e0e3e5",
+        "inverse-on-surface": "#eff1f3",
+        "on-error-container": "#93000a",
+        "primary": "#004ac6",
+        "on-surface": "#191c1e",
+        "on-tertiary": "#ffffff",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-container": "#54647a",
+        "surface-container-low": "#f2f4f6",
+        "secondary-fixed": "#d3e4fe",
+        "error": "#ba1a1a",
+        "on-tertiary-container": "#ffede6",
+        "success-container": "#d1fae5",
+        "on-success-container": "#065f46"
+      },
+      "fonts": [
+        "Inter",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "flexDirection": "col",
+        "gap": "2"
+      },
+      "tabBar": [
+        {
+          "label": "Sayaç",
+          "icon": null,
+          "active": true
+        },
+        {
+          "label": "Geçmiş",
+          "icon": null,
+          "active": true
+        },
+        {
+          "label": "Ayarlar",
+          "icon": null,
+          "active": true
+        },
+        {
+          "label": "Sayaç",
+          "icon": "calculate",
+          "active": true
+        },
+        {
+          "label": "Geçmiş",
+          "icon": "history",
+          "active": true
+        },
+        {
+          "label": "Ayarlar",
+          "icon": "settings",
+          "active": true
+        }
+      ],
+      "title": "Sıfır Durumu"
+    },
+    "937b088307b043b89e1ea732875ee084": {
+      "screenId": "937b088307b043b89e1ea732875ee084",
+      "materialSymbolsRequired": false,
+      "sections": [],
+      "buttons": [],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "tertiary-fixed": "#ffdbcd",
+        "outline-variant": "#c3c6d7",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-primary": "#ffffff",
+        "surface-container-lowest": "#ffffff",
+        "surface": "#f7f9fb",
+        "on-background": "#191c1e",
+        "outline": "#737686",
+        "on-secondary-fixed-variant": "#38485d",
+        "primary-fixed": "#dbe1ff",
+        "surface-container-highest": "#e0e3e5",
+        "inverse-surface": "#2d3133",
+        "surface-dim": "#d8dadc",
+        "tertiary-fixed-dim": "#ffb596",
+        "secondary-fixed-dim": "#b7c8e1",
+        "primary-fixed-dim": "#b4c5ff",
+        "tertiary": "#943700",
+        "surface-bright": "#f7f9fb",
+        "surface-tint": "#0053db",
+        "on-error": "#ffffff",
+        "primary-container": "#2563eb",
+        "on-tertiary-fixed": "#360f00",
+        "on-surface-variant": "#434655",
+        "on-secondary": "#ffffff",
+        "on-primary-container": "#eeefff",
+        "on-secondary-fixed": "#0b1c30",
+        "secondary-container": "#d0e1fb",
+        "inverse-primary": "#b4c5ff",
+        "surface-container-high": "#e6e8ea",
+        "surface-container": "#eceef0",
+        "tertiary-container": "#bc4800",
+        "background": "#f7f9fb",
+        "error-container": "#ffdad6",
+        "secondary": "#505f76",
+        "on-primary-fixed-variant": "#003ea8",
+        "surface-variant": "#e0e3e5",
+        "inverse-on-surface": "#eff1f3",
+        "on-error-container": "#93000a",
+        "primary": "#004ac6",
+        "on-surface": "#191c1e",
+        "on-tertiary": "#ffffff",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-container": "#54647a",
+        "surface-container-low": "#f2f4f6",
+        "secondary-fixed": "#d3e4fe",
+        "error": "#ba1a1a",
+        "on-tertiary-container": "#ffede6",
+        "success-container": "#d1fae5",
+        "on-success-container": "#065f46"
+      },
+      "fonts": [],
+      "layoutHints": {},
+      "tabBar": [],
+      "title": "sayac-app-43703 PRD"
+    },
+    "9bad004a95454ca0b47fa566caa5f7f0": {
+      "screenId": "9bad004a95454ca0b47fa566caa5f7f0",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "block",
+          "classes": [
+            "bg-[#f7f9fb]",
+            "dark:bg-slate-950",
+            "docked",
+            "full-width",
+            "top-0",
+            "bg-[#f2f4f6]",
+            "dark:bg-slate-900",
+            "flat",
+            "no-shadows",
+            "hidden"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex-1",
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "p-6",
+            "pb-32",
+            "md:pb-6",
+            "relative",
+            "z-10"
+          ],
+          "childCount": 5
+        },
+        {
+          "tag": "nav",
+          "layout": "absolute",
+          "classes": [
+            "md:hidden",
+            "bg-white/80",
+            "dark:bg-slate-900/80",
+            "backdrop-blur-xl",
+            "fixed",
+            "bottom-0",
+            "w-full",
+            "z-50",
+            "border-t-0",
+            "rounded-t-3xl"
+          ],
+          "childCount": 0
+        }
+      ],
+      "buttons": [
+        {
+          "label": "settings",
+          "classes": [
+            "p-2",
+            "text-slate-500",
+            "dark:text-slate-400",
+            "hover:bg-slate-200/50",
+            "dark:hover:bg-slate-800/50",
+            "transition-colors",
+            "rounded-full"
+          ],
+          "icon": "settings",
+          "action": "click-action",
+          "expectedRoute": "/settings",
+          "routeInferred": true
+        },
+        {
+          "label": "history",
+          "classes": [
+            "p-2",
+            "text-slate-500",
+            "dark:text-slate-400",
+            "hover:bg-slate-200/50",
+            "dark:hover:bg-slate-800/50",
+            "transition-colors",
+            "rounded-full"
+          ],
+          "icon": "history",
+          "action": "click-action",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "label": "add\nArttır",
+          "classes": [
+            "w-full",
+            "bg-gradient-to-br",
+            "from-primary",
+            "to-primary-container",
+            "text-on-primary",
+            "rounded-2xl",
+            "py-5",
+            "px-8",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-3",
+            "hover:scale-95",
+            "transition-transform",
+            "duration-200",
+            "shadow-sm",
+            "border-0",
+            "group",
+            "relative",
+            "overflow-hidden"
+          ],
+          "icon": "add",
+          "action": "create"
+        },
+        {
+          "label": "remove\nAzalt",
+          "classes": [
+            "flex-1",
+            "bg-surface-container-high",
+            "text-on-secondary-container",
+            "rounded-2xl",
+            "py-4",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2",
+            "hover:scale-95",
+            "transition-transform",
+            "duration-200",
+            "border-0"
+          ],
+          "icon": "remove",
+          "action": "click-action"
+        },
+        {
+          "label": "refresh\nSıfırla",
+          "classes": [
+            "flex-1",
+            "bg-transparent",
+            "text-primary",
+            "rounded-2xl",
+            "py-4",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2",
+            "hover:scale-95",
+            "transition-transform",
+            "duration-200",
+            "border",
+            "border-outline-variant/30"
+          ],
+          "icon": "refresh",
+          "action": "click-action"
+        },
+        {
+          "label": "calculate\nSayaç",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "bg-blue-50",
+            "dark:bg-blue-900/30",
+            "text-[#2563EB]",
+            "dark:text-blue-300",
+            "rounded-2xl",
+            "px-6",
+            "py-2",
+            "Active:",
+            "scale-95",
+            "transition-transform",
+            "duration-150",
+            "group"
+          ],
+          "icon": "calculate",
+          "action": "click-action"
+        },
+        {
+          "label": "history\nGeçmiş",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-slate-400",
+            "dark:text-slate-500",
+            "px-6",
+            "py-2",
+            "hover:text-blue-600",
+            "dark:hover:text-blue-300",
+            "transition-colors",
+            "group"
+          ],
+          "icon": "history",
+          "action": "click-action",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "label": "settings\nAyarlar",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-slate-400",
+            "dark:text-slate-500",
+            "px-6",
+            "py-2",
+            "hover:text-blue-600",
+            "dark:hover:text-blue-300",
+            "transition-colors",
+            "group"
+          ],
+          "icon": "settings",
+          "action": "click-action",
+          "expectedRoute": "/settings",
+          "routeInferred": true
+        },
+        {
+          "label": "settings",
+          "classes": [],
+          "icon": "settings",
+          "action": "click-action",
+          "expectedRoute": "/settings",
+          "routeInferred": true
+        },
+        {
+          "label": "add",
+          "classes": [],
+          "icon": "add",
+          "action": "click-action"
+        },
+        {
+          "label": "remove",
+          "classes": [],
+          "icon": "remove",
+          "action": "click-action"
+        },
+        {
+          "label": "refresh",
+          "classes": [],
+          "icon": "refresh",
+          "action": "click-action"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [
+        {
+          "label": "Sayaç",
+          "href": "#",
+          "classes": [
+            "text-[#2563EB]",
+            "dark:text-blue-400",
+            "font-bold",
+            "hover:bg-slate-200/50",
+            "dark:hover:bg-slate-800/50",
+            "transition-colors",
+            "px-4",
+            "py-2",
+            "rounded-lg",
+            "font-['Inter']",
+            "font-medium",
+            "tracking-tight"
+          ],
+          "icon": null
+        },
+        {
+          "label": "Geçmiş",
+          "href": "#",
+          "classes": [
+            "text-slate-500",
+            "dark:text-slate-400",
+            "hover:bg-slate-200/50",
+            "dark:hover:bg-slate-800/50",
+            "transition-colors",
+            "px-4",
+            "py-2",
+            "rounded-lg",
+            "font-['Inter']",
+            "font-medium",
+            "tracking-tight"
+          ],
+          "icon": null
+        },
+        {
+          "label": "Ayarlar",
+          "href": "#",
+          "classes": [
+            "text-slate-500",
+            "dark:text-slate-400",
+            "hover:bg-slate-200/50",
+            "dark:hover:bg-slate-800/50",
+            "transition-colors",
+            "px-4",
+            "py-2",
+            "rounded-lg",
+            "font-['Inter']",
+            "font-medium",
+            "tracking-tight"
+          ],
+          "icon": null
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "settings",
+        "history",
+        "add",
+        "remove",
+        "refresh",
+        "calculate"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "tertiary-fixed": "#ffdbcd",
+        "outline-variant": "#c3c6d7",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-primary": "#ffffff",
+        "surface-container-lowest": "#ffffff",
+        "surface": "#f7f9fb",
+        "on-background": "#191c1e",
+        "outline": "#737686",
+        "on-secondary-fixed-variant": "#38485d",
+        "primary-fixed": "#dbe1ff",
+        "surface-container-highest": "#e0e3e5",
+        "inverse-surface": "#2d3133",
+        "surface-dim": "#d8dadc",
+        "tertiary-fixed-dim": "#ffb596",
+        "secondary-fixed-dim": "#b7c8e1",
+        "primary-fixed-dim": "#b4c5ff",
+        "tertiary": "#943700",
+        "surface-bright": "#f7f9fb",
+        "surface-tint": "#0053db",
+        "on-error": "#ffffff",
+        "primary-container": "#2563eb",
+        "on-tertiary-fixed": "#360f00",
+        "on-surface-variant": "#434655",
+        "on-secondary": "#ffffff",
+        "on-primary-container": "#eeefff",
+        "on-secondary-fixed": "#0b1c30",
+        "secondary-container": "#d0e1fb",
+        "inverse-primary": "#b4c5ff",
+        "surface-container-high": "#e6e8ea",
+        "surface-container": "#eceef0",
+        "tertiary-container": "#bc4800",
+        "background": "#f7f9fb",
+        "error-container": "#ffdad6",
+        "secondary": "#505f76",
+        "on-primary-fixed-variant": "#003ea8",
+        "surface-variant": "#e0e3e5",
+        "inverse-on-surface": "#eff1f3",
+        "on-error-container": "#93000a",
+        "primary": "#004ac6",
+        "on-surface": "#191c1e",
+        "on-tertiary": "#ffffff",
+        "on-primary-fixed": "#00174b",
+        "on-secondary-container": "#54647a",
+        "surface-container-low": "#f2f4f6",
+        "secondary-fixed": "#d3e4fe",
+        "error": "#ba1a1a",
+        "on-tertiary-container": "#ffede6",
+        "success-container": "#d1fae5",
+        "on-success-container": "#065f46"
+      },
+      "fonts": [
+        "Inter",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "flexDirection": "col",
+        "gap": "4"
+      },
+      "tabBar": [
+        {
+          "label": "Sayaç",
+          "icon": null,
+          "active": false
+        },
+        {
+          "label": "Geçmiş",
+          "icon": null,
+          "active": false
+        },
+        {
+          "label": "Ayarlar",
+          "icon": null,
+          "active": false
+        },
+        {
+          "label": "Sayaç",
+          "icon": "calculate",
+          "active": true
+        },
+        {
+          "label": "Geçmiş",
+          "icon": "history",
+          "active": false
+        },
+        {
+          "label": "Ayarlar",
+          "icon": "settings",
+          "active": false
+        }
+      ],
+      "title": "Ana Sayfa"
+    }
+  }
+}

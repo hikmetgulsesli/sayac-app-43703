@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sayaç - Maksimum Uyarı</title>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-fixed": "#ffdbcd",
+                        "outline-variant": "#c3c6d7",
+                        "on-tertiary-fixed-variant": "#7d2d00",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f7f9fb",
+                        "on-background": "#191c1e",
+                        "outline": "#737686",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "primary-fixed": "#dbe1ff",
+                        "surface-container-highest": "#e0e3e5",
+                        "inverse-surface": "#2d3133",
+                        "surface-dim": "#d8dadc",
+                        "tertiary-fixed-dim": "#ffb596",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "tertiary": "#943700",
+                        "surface-bright": "#f7f9fb",
+                        "surface-tint": "#0053db",
+                        "on-error": "#ffffff",
+                        "primary-container": "#2563eb",
+                        "on-tertiary-fixed": "#360f00",
+                        "on-surface-variant": "#434655",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#eeefff",
+                        "on-secondary-fixed": "#0b1c30",
+                        "secondary-container": "#d0e1fb",
+                        "inverse-primary": "#b4c5ff",
+                        "surface-container-high": "#e6e8ea",
+                        "surface-container": "#eceef0",
+                        "tertiary-container": "#bc4800",
+                        "background": "#f7f9fb",
+                        "error-container": "#ffdad6",
+                        "secondary": "#505f76",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "surface-variant": "#e0e3e5",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-error-container": "#93000a",
+                        "primary": "#004ac6",
+                        "on-surface": "#191c1e",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#00174b",
+                        "on-secondary-container": "#54647a",
+                        "surface-container-low": "#f2f4f6",
+                        "secondary-fixed": "#d3e4fe",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#ffede6"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter", "sans-serif"],
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .glass-panel {
+                @apply bg-surface-bright/80 backdrop-blur-[20px] shadow-[0_20px_40px_rgba(0,74,198,0.06)];
+            }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen font-body flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container overflow-hidden">
+<!-- TopAppBar -->
+<header class="bg-[#f7f9fb] dark:bg-slate-950 sticky top-0 w-full z-40 flat no-shadows">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-screen-xl mx-auto">
+<h1 class="text-xl font-bold text-slate-900 dark:text-slate-50 font-['Inter'] font-medium tracking-tight">Sayacı</h1>
+<!-- Web Navigation (Hidden on Mobile) -->
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-[#2563EB] dark:text-blue-400 font-bold hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors px-4 py-2 rounded-lg flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calculate</span>
+                    Sayaç
+                </a>
+<a class="text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors px-4 py-2 rounded-lg flex items-center gap-2" href="#">
+<span class="material-symbols-outlined">history</span>
+                    Geçmiş
+                </a>
+<a class="text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors px-4 py-2 rounded-lg flex items-center gap-2" href="#">
+<span class="material-symbols-outlined">settings</span>
+                    Ayarlar
+                </a>
+</nav>
+<!-- Trailing Icons (Mobile) -->
+<div class="flex md:hidden gap-2">
+<button class="text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<button class="text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined">history</span>
+</button>
+</div>
+</div>
+<!-- Separation Logic -->
+<div class="h-[1px] w-full bg-[#f2f4f6] dark:bg-slate-900"></div>
+</header>
+<!-- Main Content Canvas (Background View) -->
+<main class="flex-1 flex flex-col items-center justify-center px-6 relative z-10 pb-24 md:pb-0">
+<!-- The Kinetic Gallery Approach: Asymmetry and Scale -->
+<div class="flex flex-col items-center justify-center w-full max-w-2xl mx-auto -mt-12">
+<div class="mb-4">
+<span class="text-sm font-bold uppercase tracking-[0.2em] text-outline">Geçerli Sayı</span>
+</div>
+<!-- Hero Counter -->
+<div class="mb-16 relative">
+<!-- Ghost glow behind the number -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-primary-container/5 rounded-full blur-3xl"></div>
+<h2 class="text-[5rem] md:text-[8rem] font-extrabold tracking-tighter text-on-surface leading-none relative z-10 drop-shadow-sm">
+                    999,999
+                </h2>
+</div>
+<!-- Controls Panel -->
+<div class="flex items-center gap-6 bg-surface-container-low p-3 rounded-full shadow-[0_8px_30px_rgba(0,0,0,0.02)]">
+<!-- Decrease Button -->
+<button class="w-20 h-20 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center hover:scale-95 transition-transform duration-200 shadow-sm border border-outline-variant/10 group">
+<span class="material-symbols-outlined text-4xl group-hover:text-primary-container transition-colors">remove</span>
+</button>
+<!-- Separator -->
+<div class="w-[2px] h-12 bg-surface-container-highest rounded-full"></div>
+<!-- Increase Button (Disabled/Ghosted) -->
+<button class="w-20 h-20 rounded-full bg-surface-variant/50 text-outline flex items-center justify-center opacity-40 cursor-not-allowed" disabled="">
+<span class="material-symbols-outlined text-4xl">add</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Modal Overlay -->
+<div class="fixed inset-0 z-[60] flex items-center justify-center px-4 sm:px-6">
+<!-- Backdrop Blur -->
+<div class="absolute inset-0 bg-inverse-surface/30 backdrop-blur-md transition-opacity"></div>
+<!-- Modal Card -->
+<div class="relative bg-surface-bright/90 backdrop-blur-[24px] w-full max-w-[420px] rounded-[2rem] p-8 md:p-10 flex flex-col items-center text-center shadow-[0_40px_80px_rgba(0,74,198,0.12)] border border-white/40 ring-1 ring-black/5 transform scale-100 transition-transform">
+<!-- Warning Icon Container (Status Indicator) -->
+<div class="w-20 h-20 rounded-2xl bg-tertiary-fixed flex items-center justify-center mb-6 shadow-inner">
+<span class="material-symbols-outlined text-5xl text-on-tertiary-fixed" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<!-- Narrative -->
+<h3 class="text-2xl font-bold text-on-surface mb-3 font-headline tracking-tight">Maksimum değere ulaştınız.</h3>
+<p class="text-on-surface-variant font-body mb-8 text-base leading-relaxed max-w-[280px]">
+                Bu sayaç için belirlenen üst sınıra geldiniz. Daha fazla artırma işlemi yapılamaz.
+            </p>
+<!-- Primary Action Button -->
+<button class="w-full py-4 rounded-xl bg-gradient-to-br from-primary to-primary-container text-on-primary font-bold uppercase tracking-[0.05em] text-sm hover:opacity-90 active:scale-[0.98] transition-all shadow-md">
+                Tamam
+            </button>
+</div>
+</div>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl fixed bottom-0 w-full z-50 border-t-0 rounded-t-3xl shadow-[0_-20px_40px_rgba(0,74,198,0.06)]">
+<div class="flex justify-around items-center px-4 pb-6 pt-2 font-['Inter'] text-[10px] font-bold uppercase tracking-widest">
+<!-- Active -->
+<a class="flex flex-col items-center justify-center bg-blue-50 dark:bg-blue-900/30 text-[#2563EB] dark:text-blue-300 rounded-2xl px-6 py-2 scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">calculate</span>
+                Sayaç
+            </a>
+<!-- Inactive -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-6 py-2 hover:text-blue-600 dark:hover:text-blue-300 transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">history</span>
+                Geçmiş
+            </a>
+<!-- Inactive -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-6 py-2 hover:text-blue-600 dark:hover:text-blue-300 transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">settings</span>
+                Ayarlar
+            </a>
+</div>
+</nav>
+</body></html>
